@@ -1,0 +1,48 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+env/
+venv/
+ENV/
+
+# Streamlit config & secrets + Auth credentials
+.streamlit/secrets.toml
+config*.yaml
+data/config*.yaml
+
+# Large datasets & archive binaries (>100MB / NetCDF / Media)
+*.rar
+*.zip
+*.tar.gz
+*.nc
+*.nc4
+*.parquet
+*.safetensors
+*.exe
+*.mp4
+*.shp
+*.dbf
+*.sbn
+*.sbx
+*.shx
+*.cpg
+
+# Heavy non-dashboard / raw folders
+chatbot/
+berkerly/
+Gui Anomali Suhu/
+World_EEZ_v12_20231025/
+raw/
+
+# Log files
+*.log
+logs/
+chatbot_logs.csv
+
+# Temporary and backup files
+temp_files/
+backup_dashboard_*/
+
